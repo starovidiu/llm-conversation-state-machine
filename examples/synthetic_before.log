@@ -1,0 +1,12 @@
+# SYNTHETIC RECONSTRUCTION — NOT PRODUCTION LOGS
+turn=1 Router -> Intake
+turn=1 Intake -> cancel(Thu), book(Fri)
+turn=1 Validator -> cancellation pending
+turn=1 Responder -> cancellation confirmed
+turn=1 Tool -> refund issued
+turn=2 Router -> unresolved intent
+turn=2 Intake -> cancel(Thu), book(Fri)
+turn=2 Validator -> cancellation pending
+turn=2 Responder -> cancellation confirmed
+turn=2 Tool -> refund issued again
+# Narrative models 9 turns and 14 calls; not executed or measured.

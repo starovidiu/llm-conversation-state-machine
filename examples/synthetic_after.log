@@ -1,0 +1,6 @@
+# SYNTHETIC FIXTURE — NOT PRODUCTION LOGS
+AWAIT_INPUT --USER_MESSAGE--> CONFIRM_CANCEL
+CONFIRM_CANCEL --USER_YES--> EXECUTE_CANCEL
+EXECUTE_CANCEL --CANCEL_OK--> BOOK_NEW
+# One simulated refund; three simulated model invocations.
+# Friday booking is pending.
